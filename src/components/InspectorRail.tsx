@@ -483,7 +483,14 @@ export function InspectorRail({
                 <Lock className="h-3.5 w-3.5" style={{ color: 'var(--accent)' }} aria-hidden="true" />
                 <span>Fixed minimal OAuth scope</span>
               </div>
-              <code className="mt-1.5 block break-all font-mono-tabular text-[11px]" style={{ color: 'var(--muted)' }}>
+              <code
+                className="mt-1.5 block overflow-x-auto whitespace-nowrap rounded px-2 py-1 font-mono-tabular text-[10.5px]"
+                style={{
+                  backgroundColor: 'var(--bg-elevated)',
+                  border: '1px solid var(--border)',
+                  color: 'var(--ink-secondary)',
+                }}
+              >
                 {DRIVE_FILE_SCOPE}
               </code>
               <p className="mt-1.5 mb-0 leading-relaxed" style={{ color: 'var(--muted)' }}>
